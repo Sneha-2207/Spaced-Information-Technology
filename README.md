@@ -43,11 +43,6 @@ The website was developed to present space-related information in an accessible 
 ### Process flow
 ![Process flow](screenshots/Flow.jpeg)
 
-## Team
-As listed in the presentation:
-- Uzma Shaikh
-- Mrunal Dhongade
-- Sneha Bobade
 
 **Project guide:** Prof. Iffat Kazi
 
